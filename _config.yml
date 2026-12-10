@@ -1,0 +1,21 @@
+# FinBreak's public pages: the support page and the privacy policy, in Spanish
+# and English, which GitHub Pages serves at https://arielhgl.github.io/finbreak-site/
+# from the owner's public repository arielhgl/finbreak-site (docs/PHASE4_5_DESIGN.md
+# §D 2). Scripts/site.sh copies this folder there and adds privacidad.md and
+# privacy.md, the policies the app bundles (FinBreak/Legal/), so no other copy of
+# them exists (docs/release.md, "Publishing the pages").
+title: FinBreak
+# The values GitHub Pages sets for this project site, written down so a local
+# build (jekyll build) links the header and the stylesheet under /finbreak-site/ too.
+url: https://arielhgl.github.io
+baseurl: /finbreak-site
+# minima, one of the themes GitHub Pages supports, marks each page's language
+# (its front matter's lang) for screen readers.
+theme: minima
+# The header's links, in this order, and not the index, which the title links to.
+# _includes/header.html, minima's header with each link's lang, draws them.
+header_pages:
+  - soporte.md
+  - privacidad.md
+  - support.md
+  - privacy.md
