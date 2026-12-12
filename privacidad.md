@@ -9,7 +9,7 @@ layout: default
 
 # Aviso de privacidad de FinBreak
 
-**Versión 2** · vigente desde el 10 de diciembre de 2026
+**Versión 3** · vigente desde el 12 de diciembre de 2026
 
 Este aviso explica qué datos personales trata FinBreak, para qué, quién más los ve, cuánto tiempo se conservan y cómo ejercer tus derechos. Se emite conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y aplica a la app FinBreak en iPhone, iPad, Mac y Apple Vision Pro.
 
@@ -25,11 +25,12 @@ Ariel Hiram Gomez Lopez, con domicilio en Monterrey, Nuevo León, México, es re
 - **Información financiera** que registras: gastos, ingresos, presupuestos, planes y compras a meses.
 - **Información de pago** que describes: la forma de pago y, de una tarjeta, su banco, su red y sus últimos cuatro dígitos. Nunca el número completo de una tarjeta, su vencimiento ni su código de seguridad.
 - **Otro contenido** que escribes: notas, etiquetas y los nombres de categorías y espacios.
+- **El lugar de un gasto**, solo si tú lo agregas: su nombre, su dirección y sus coordenadas. Puedes buscarlo, escribirlo o, en iPhone y iPad, tocar «Usar mi ubicación actual»; solo entonces FinBreak lee la ubicación de tu dispositivo, una vez y con tu permiso.
 - **Los mensajes que nos escribes**: tu correo, lo que escribes y lo que adjuntas, como un diagnóstico.
 
 Como cualquier servicio en internet, el servidor también guarda la dirección IP y el dispositivo de cada sesión iniciada, y lleva registros técnicos de cada solicitud (ver «Cuánto tiempo los conservamos»).
 
-Fuera de los registros técnicos (ver «Cuánto tiempo los conservamos»), que guardan cada solicitud y la ubicación aproximada que se deduce de tu dirección IP, FinBreak no recopila tu ubicación, tus contactos, tus fotos, datos de salud, identificadores de publicidad ni datos de cómo usas la app, y no te pide datos personales sensibles.
+Fuera de los registros técnicos (ver «Cuánto tiempo los conservamos»), que guardan cada solicitud y la ubicación aproximada que se deduce de tu dirección IP, y del lugar que tú agregas a un gasto, FinBreak no sigue tu ubicación ni la lee en segundo plano, y no recopila tus contactos, tus fotos, datos de salud, identificadores de publicidad ni datos de cómo usas la app, y no te pide datos personales sensibles.
 
 ## Para qué los usamos
 
@@ -52,7 +53,8 @@ Al crear tu cuenta o empezar a usar FinBreak sin cuenta, aceptas el tratamiento 
 - **Las personas con quienes compartes un espacio** ven lo que contiene (registros, personas, categorías y presupuestos), tu nombre y quién agregó cada registro. Sus propietarios ven además el historial de cambios del espacio, con los valores anteriores de lo que se editó y lo que se eliminó (ver «Cuánto tiempo los conservamos»). Tú decides a quién invitas, y los propietarios de un espacio deciden quién es miembro.
 - **Supabase** aloja la base de datos y el inicio de sesión de FinBreak como encargado, que trata los datos solo por nuestra cuenta, en servidores de Estados Unidos (región us-east-2, Ohio).
 - **Google (Gmail)** envía los correos con tus códigos y los avisos de seguridad de tu cuenta.
-- **Apple** procesa el inicio de sesión con Apple y, cuando eliminas tu cuenta, la revocación de ese acceso; si no se revoca (por ejemplo, si confirmas con un código), la app te lo dice y cómo quitar FinBreak de Iniciar sesión con Apple en los ajustes de tu dispositivo. Si en los ajustes de tu dispositivo eliges compartir análisis con los desarrolladores, Apple puede enviarnos reportes de fallos que no te identifican.
+- **Apple** procesa el inicio de sesión con Apple y, cuando eliminas tu cuenta, la revocación de ese acceso; si no se revoca (por ejemplo, si confirmas con un código), la app te lo dice y cómo quitar FinBreak de Iniciar sesión con Apple en los ajustes de tu dispositivo. Si en los ajustes de tu dispositivo eliges compartir análisis con los desarrolladores, Apple puede enviarnos reportes de fallos que no te identifican. Cuando buscas el lugar de un gasto, lo que escribes se envía a Apple Maps para mostrarte resultados, y Apple lo trata conforme a su propia política de privacidad.
+- **Frankfurter** (frankfurter.dev), un servicio abierto que publica los tipos de cambio de referencia de los bancos centrales, nos da el tipo de cambio cuando registras un gasto o un ingreso en otra moneda. Solo recibe las dos monedas y la fecha del gasto o del ingreso: nunca el monto, la descripción ni dato alguno de tu cuenta. Como en toda consulta por internet, ve la dirección IP de tu dispositivo.
 
 Exigimos a Supabase tratar tus datos solo para prestarnos su servicio y protegerlos al menos como lo describe este aviso. Google trata los correos que te enviamos desde Gmail, y los que nos escribes, según sus propios términos y su aviso de privacidad (policies.google.com/privacy).
 

@@ -9,7 +9,7 @@ layout: default
 
 # FinBreak Privacy Policy
 
-**Version 2** · effective December 10, 2026
+**Version 3** · effective December 12, 2026
 
 This policy explains what personal data FinBreak handles, what for, who else sees it, how long it is kept and how to exercise your rights. It is issued under Mexico’s Federal Law on the Protection of Personal Data Held by Private Parties and applies to the FinBreak app on iPhone, iPad, Mac and Apple Vision Pro. The Spanish version (Aviso de privacidad) is the original; this is its translation.
 
@@ -25,11 +25,12 @@ Ariel Hiram Gomez Lopez, of Monterrey, Nuevo León, Mexico, is responsible for h
 - **Financial information** you record: expenses, incomes, budgets, plans and instalment purchases.
 - **Payment information** you describe: the form of payment and, for a card, its bank, its network and its last four digits. Never a card’s full number, its expiry date or its security code.
 - **Other content** you write: notes, tags and the names of categories and spaces.
+- **The place of an expense**, only if you add it: its name, its address and its coordinates. You can search for it, type it or, on iPhone and iPad, tap “Use my current location”; only then does FinBreak read your device’s location, once and with your permission.
 - **The messages you write to us**: your email address, what you write and what you attach, such as a diagnostics report.
 
 Like any internet service, the server also keeps the IP address and device of each signed-in session, and technical logs of each request (see “How long we keep it”).
 
-Apart from the technical logs (see “How long we keep it”), which keep each request and the approximate location worked out from your IP address, FinBreak does not collect your location, your contacts, your photos, health data, advertising identifiers or data about how you use the app, and it does not ask you for sensitive personal data.
+Apart from the technical logs (see “How long we keep it”), which keep each request and the approximate location worked out from your IP address, and from the place you add to an expense, FinBreak does not follow your location or read it in the background, and it does not collect your contacts, your photos, health data, advertising identifiers or data about how you use the app, and it does not ask you for sensitive personal data.
 
 ## What we use it for
 
@@ -52,7 +53,8 @@ By creating your account or starting to use FinBreak without an account, you acc
 - **The people you share a space with** see what it holds (entries, people, categories and budgets), your name and who added each entry. Its owners also see the space’s change history, with the earlier values of what was edited and what was deleted (see “How long we keep it”). You decide whom you invite, and a space’s owners decide who is a member.
 - **Supabase** hosts FinBreak’s database and sign-in as a processor, handling the data only on our behalf, on servers in the United States (region us-east-2, Ohio).
 - **Google (Gmail)** sends the emails with your codes and your account’s security notices.
-- **Apple** handles Sign in with Apple and, when you delete your account, the revocation of that access; if it is not revoked (for example, if you confirm with a code), the app tells you so and how to remove FinBreak from Sign in with Apple in your device’s settings. If you choose in your device’s settings to share analytics with developers, Apple may send us crash reports that do not identify you.
+- **Apple** handles Sign in with Apple and, when you delete your account, the revocation of that access; if it is not revoked (for example, if you confirm with a code), the app tells you so and how to remove FinBreak from Sign in with Apple in your device’s settings. If you choose in your device’s settings to share analytics with developers, Apple may send us crash reports that do not identify you. When you search for the place of an expense, what you type is sent to Apple Maps to show you results, and Apple handles it under its own privacy policy.
+- **Frankfurter** (frankfurter.dev), an open service that publishes the reference exchange rates of central banks, gives us the exchange rate when you record an expense or an income in another currency. It receives only the two currencies and the date of the expense or the income: never the amount, the description or anything of your account. As with any request over the internet, it sees your device’s IP address.
 
 We require Supabase to use your data only to provide its service to us, and to protect it at least as this policy describes. Google handles the emails we send you from Gmail, and the ones you write to us, under its own terms and privacy policy (policies.google.com/privacy).
 
